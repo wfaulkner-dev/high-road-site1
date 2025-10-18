@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>High Road Business Solutions LLC — Case Study Layout (Photo-Matched)</title>
+  <meta name="description" content="High Road Business Solutions LLC helps small businesses grow through smarter strategy, stronger sales training, pop-up training, and clear operational guidance.">
+  <meta name="theme-color" content="#0e3e44">
+  <meta property="og:title" content="High Road Business Solutions LLC">
+  <meta property="og:description" content="Choose the High Road to Success! Retail consulting, sales training, and pop-up training with targeted customer reach systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://highroadbusinesssolutions.netlify.app/">
+  <style>
+    /* Photo-matched palette: deep teal + gold accent */
+    :root{
+      --bg:#0e3e44;        /* deep teal */
+      --card:#11545c;      /* teal card */
+      --brand:#0a6f73;     /* primary teal */
+      --brand-200:#118a91; /* lighter teal */
+      --brand-300:#17a7af; /* accent teal */
+      --text:#f6f8f8;      /* near-white */
+      --muted:#cfe3e5;     /* soft aqua-gray */
+      --accent:#f0b43a;    /* sunrise gold */
+      --shadow:0 10px 30px rgba(0,0,0,.25);
+      --radius:18px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 12% -10%, rgba(23,167,175,.18), transparent 60%),
+        radial-gradient(1200px 700px at 88% 0%, rgba(240,180,58,.12), transparent 60%),
+        var(--bg);
+      line-height:1.55;
+    }
+    a{color:var(--brand-300); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+
+    /* Nav */
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(150%) blur(6px);
+      background: color-mix(in oklab, var(--bg) 70%, #000 30% / 60%);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; align-items:center; gap:.6rem; font-weight:800; letter-spacing:.2px}
+    .brand-logo{
+      width:28px; height:28px; border-radius:50%;
+      background: conic-gradient(from 180deg, var(--accent), var(--brand-300));
+      box-shadow:0 0 0 3px color-mix(in oklab, var(--brand-200) 60%, transparent);
+    }
+    .nav-links{display:flex; gap:1.2rem}
+    .cta{
+      background:linear-gradient(135deg, var(--brand-200), var(--brand-300));
+      color:white; padding:.55rem .9rem; border-radius:999px; box-shadow:var(--shadow); font-weight:700
+    }
+    .cta:hover{filter:brightness(1.05); text-decoration:none}
+
+    /* Common */
+    section{padding:clamp(44px,6vw,90px) 0}
+    h2{font-size:clamp(22px,3.2vw,32px); margin:0 0 12px}
+    p{margin:0 0 14px}
+    .badge{
+      font-size:13px; color:#eef4f4;
+      padding:.35rem .6rem; border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: color-mix(in oklab, var(--bg) 70%, #fff 30% / 14%);
+    }
+    .badges{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    .card{
+      background: color-mix(in oklab, var(--card) 90%, #fff 10% / 16%);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      backdrop-filter: blur(2px);
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:.5rem;
+      background: color-mix(in oklab, var(--bg) 70%, #fff 30% / 14%);
+      border:1px solid rgba(255,255,255,.14);
+      padding:.55rem .85rem; border-radius:999px; color:var(--text); font-weight:600
+    }
+    .muted{color:var(--muted)}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:26px}
+    .service{padding:22px; border-radius:16px; border:1px solid rgba(255,255,255,.10)}
+    .service h3{margin:0 0 8px; font-size:20px}
+    .contact{display:grid; grid-template-columns: 1.1fr .9fr; gap:26px; align-items:start}
+    form{
+      display:grid; gap:12px; padding:18px; border-radius:16px;
+      border:1px solid rgba(255,255,255,.10);
+      background: color-mix(in oklab, var(--card) 90%, #fff 10% / 16%);
+    }
+    input, textarea, button{
+      width:100%; padding:12px 14px; border-radius:12px;
+      border:1px solid rgba(255,255,255,.18); background: color-mix(in oklab, var(--bg) 85%, #fff 15%);
+      color:var(--text); font-size:16px
+    }
+    input::placeholder, textarea::placeholder{color: color-mix(in oklab, var(--muted) 80%, #fff 20%)}
+    textarea{min-height:120px; resize:vertical}
+    button{
+      background:linear-gradient(135deg, var(--brand-200), var(--brand-300));
+      border:0; font-weight:800; cursor:pointer; box-shadow:var(--shadow)
+    }
+    button:hover{filter:brightness(1.06)}
+    footer{
+      padding:28px 0; color:#e5eeee; font-size:14px; text-align:center;
+      border-top:1px solid rgba(255,255,255,.10);
+      background: color-mix(in oklab, var(--bg) 90%, #000 10%);
+    }
+
+    /* Hero (compact) */
+    .hero .headline{font-size:clamp(28px,3.8vw,48px); margin:0 0 8px}
+    .hero .sub{color:var(--muted)}
+
+    /* Case study section */
+    .case .wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:26px; align-items:center}
+    .case img{width:100%; height:460px; object-fit:cover; border-radius:18px;
+      border:1px solid rgba(255,255,255,.10); box-shadow:var(--shadow)}
+    .case .card{padding:22px}
+    @media (max-width:900px){
+      .grid-2, .contact{grid-template-columns:1fr}
+      .case .wrap{grid-template-columns:1fr}
+      .case img{height:auto}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><div class="brand-logo" aria-hidden="true"></div><span>High Road Business Solutions LLC</span></div>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1 class="headline">Choose the High Road to Success!</h1>
+        <p class="sub">Helping small businesses grow through smarter strategy, stronger sales training, and clear operational guidance.</p>
+        <div class="badges">
+          <span class="badge">Retail Operations Consulting</span>
+          <span class="badge">Sales Training</span>
+          <span class="badge">Pop-Up Training</span>
+          <span class="badge">Consulting & Growth Strategy</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="case">
+      <div class="container wrap">
+        <img src="assets/popup.png" alt="Live retail pop-up execution after training">
+        <div class="card">
+          <h2 style="margin-top:0">Featured Example</h2>
+          <p>What a trained team looks like in the wild: professional setup, clean presentation, confident engagement, and clear CTAs. We pair pop-up sales training with targeted customer-reach systems so great teams aren’t waiting on foot traffic — they’re ready for it.</p>
+          <p class="muted">Want this for your next event? We’ll tailor the playbook to your products, audience, and goals.</p>
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="pill" href="#contact">Book a consultation</a>
+            <a class="pill" href="tel:16038410886">Call 603-841-0886</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About</h2>
+        <div class="card" style="padding:22px">
+          <p>After more than 20 years in retail leadership, our founder saw a pattern — most small businesses don’t fail from lack of effort, but from lack of structure, training, and follow-through. <strong>High Road Business Solutions</strong> was created to bring big-brand clarity to independent businesses through hands-on retail consulting, sales development, and pop-up training — <strong>combined with targeted customer-reach systems</strong> that help ensure the doors stay busy once the team is ready to sell.</p>
+          <p>We don’t build abstract systems; we build <em>working processes</em> that teams can actually use — on the floor, behind the counter, or out in the community.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Services</h2>
+        <div class="grid-2">
+          <article class="service card">
+            <h3>Retail Operations Consulting</h3>
+            <p class="muted">Find and fix operational bottlenecks — scheduling, inventory flow, staffing, and training follow-through — to improve efficiency and profit without burning out your team.</p>
+          </article>
+          <article class="service card">
+            <h3>Sales Training</h3>
+            <p class="muted">Teach staff to connect, communicate, and convert with compliant, natural language that builds genuine customer trust.</p>
+          </article>
+          <article class="service card">
+            <h3>Pop-Up Sales Training</h3>
+            <p class="muted">Set up and operate pop-ups that look professional, feel approachable, and generate repeat customers. From table layout to closing strategy, every move is deliberate — not accidental.</p>
+          </article>
+          <article class="service card">
+            <h3>Consulting & Growth Strategy</h3>
+            <p class="muted">Clarify what’s working, what’s wasted, and where to focus next. Actionable guidance that gives owners confidence in their next decision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p class="muted">Let’s talk about your next phase of growth. We respond personally — no templates.</p>
+          <div style="margin:14px 0 20px">
+            <a class="pill" href="tel:16038410886">📞 603-841-0886</a>
+            <a class="pill" href="mailto:WFaulkner@HighRoadBusinessSolutionsllc.com">✉️ WFaulkner@HighRoadBusinessSolutionsllc.com</a>
+          </div>
+          <form name="contact" method="POST" data-netlify="true" action="/success.html">
+            <input type="hidden" name="form-name" value="contact">
+            <label>
+              <span class="muted">Your Name</span>
+              <input type="text" name="name" required aria-label="Your Name">
+            </label>
+            <label>
+              <span class="muted">Your Email</span>
+              <input type="email" name="email" required aria-label="Your Email">
+            </label>
+            <label>
+              <span class="muted">How can we help you?</span>
+              <textarea name="message" required aria-label="Message"></textarea>
+            </label>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+        <aside class="card" style="padding:22px">
+          <h3 style="margin-top:0">Why Choose the High Road?</h3>
+          <ul>
+            <li>Decades of real-world retail experience</li>
+            <li>Clear, actionable strategies — no buzzwords</li>
+            <li>Emphasis on execution and accountability</li>
+            <li>Built for everyday use, not just presentations</li>
+          </ul>
+          <p class="muted">You’ll walk away with a plan you understand — and know how to apply immediately.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">© 2025 High Road Business Solutions LLC — All Rights Reserved · <a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
